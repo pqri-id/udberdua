@@ -1,0 +1,42 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 26 modules transformed.
+node.exe : [31mΓ£ù[39m Build failed in 2.40s
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([31mΓ£ù[3 
+   9m Build failed in 2.40s:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[31merror during build:
+[31m[vite]: Rollup failed to resolve import 
+"lucide-react" from "C:/laragon/www/udberdua/resources/js
+/Pages/History/Index.jsx".
+This is most likely unintended because it can break your 
+application at runtime.
+If you do want to externalize this module explicitly add 
+it to
+`build.rollupOptions.external`[31m
+    at viteLog (file:///C:/laragon/www/udberdua/node_modu
+les/vite/dist/node/chunks/config.js:33635:57)
+    at file:///C:/laragon/www/udberdua/node_modules/vite/
+dist/node/chunks/config.js:33669:73
+    at onwarn (file:///C:/laragon/www/udberdua/node_modul
+es/@vitejs/plugin-react/dist/index.js:90:7)
+    at file:///C:/laragon/www/udberdua/node_modules/vite/
+dist/node/chunks/config.js:33669:28
+    at onRollupLog (file:///C:/laragon/www/udberdua/node_
+modules/vite/dist/node/chunks/config.js:33664:63)
+    at onLog (file:///C:/laragon/www/udberdua/node_module
+s/vite/dist/node/chunks/config.js:33467:4)
+    at file:///C:/laragon/www/udberdua/node_modules/rollu
+p/dist/es/shared/node-entry.js:20981:32
+    at Object.logger [as onLog] (file:///C:/laragon/www/u
+dberdua/node_modules/rollup/dist/es/shared/node-entry.js:
+22968:9)
+    at ModuleLoader.handleInvalidResolvedId (file:///C:/l
+aragon/www/udberdua/node_modules/rollup/dist/es/shared/no
+de-entry.js:21712:26)
+    at file:///C:/laragon/www/udberdua/node_modules/rollu
+p/dist/es/shared/node-entry.js:21670:26[39m

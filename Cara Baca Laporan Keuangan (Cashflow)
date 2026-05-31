@@ -1,0 +1,40 @@
+# Panduan Lengkap Membaca Laporan Keuangan (POS Ud.Berdua)
+
+Berikut adalah penjelasan detail dari mana angka-angka di halaman Laporan dan Dashboard Anda berasal, berdasarkan logika cerdas sistem stok FIFO (*First-In, First-Out*) yang sudah kita tanamkan di kode sumber:
+
+## 1. Pemasukan (Total Income)
+- **Apa itu?** Total uang uang masuk ke toko Anda. Dalam bahasa bisnis, inilah yang disebut **OMZET** atau **Pendapatan Kotor**.
+- **Dari mana angkanya?** Didapatkan murni dari seluruh **Total Transaksi Penjualan di Kasir**. Kembalian ke pelanggan sudah otomatis diabaikan, jadi yang tercatat murni harga barang yang dibayar pelanggan. (Ditambah pemasukan manual lain jika Anda mencatatnya).
+
+## 2. Pengeluaran (Total Expense)
+- **Apa itu?** Seluruh uang kas yang keluar dari laci atau rekening Anda.
+- **Dari mana angkanya?** Gabungan dari dua hal:
+  1. **Pembelian Barang (Kulakan):** Uang yang Anda bayarkan ke *Supplier* untuk menambah stok.
+  2. **Beban Operasional:** Uang yang dicatat untuk pengeluaran non-barang (seperti Gaji Karyawan, Listrik, Bensin, Uang Makan, dll).
+
+> [!IMPORTANT]
+> **Penting:** Uang "Kembalian" kepada pelanggan di kasir secara otomatis **dicegah** agar tidak masuk ke hitungan Pengeluaran ini, sehingga laporan Anda tidak akan bocor/keliru.
+
+## 3. Laba Kotor (Gross Profit)
+- **Apa itu?** Keuntungan murni dari selisih harga jual dan harga beli barang dagangan (Margin Produk).
+- **Dari mana angkanya?** `Pemasukan Penjualan` dikurangi `Harga Modal Barang yang LAKU`.
+- **Contoh:** Jika Anda kulakan 10 dus Aqua (@Rp20.000) = Keluar Rp200.000. Hari ini laku 1 dus dengan harga Rp25.000. Maka **Laba Kotor** Anda adalah = Rp25.000 (Harga Jual) - Rp20.000 (Harga Modal Aqua yang laku) = **Rp 5.000**.
+
+## 4. Laba Bersih (Net Profit)
+- **Apa itu?** Inilah yang disebut dengan **PROFIT** atau **NET PROFIT** (Keuntungan Sebenarnya). Uang ini adalah hasil keringat bersih toko Anda yang siap dinikmati atau ditabung.
+- **Dari mana angkanya?** `Laba Kotor` dikurangi `Beban Operasional` (Listrik, Gaji, Makan, dll).
+- **Contoh:** Dari Laba Kotor jualan Aqua tadi (Rp 5.000), ternyata hari itu Anda bayar parkir Rp 2.000 (Operasional). Maka **Laba Bersih** Anda adalah **Rp 3.000**.
+
+## 5. Surplus Kas (Net Cashflow)
+- **Apa itu?** Sisa saldo uang fisik riil yang bertambah atau berkurang di laci/bank pada hari atau periode tersebut. (Arus Kas).
+- **Dari mana angkanya?** `Pemasukan Keseluruhan` dikurangi `Pengeluaran Keseluruhan (termasuk uang belanja/kulakan)`.
+- Mengapa Surplus bisa minus padahal Laba Bersih positif? 
+  *Karena jika Anda Laba Rp 3.000, tapi hari itu Anda memborong kulakan Rokok seharga Rp 1.000.000, maka uang riil di laci akan amblas/minus, meskipun secara bisnis Anda hari itu mencatat Untung jualan.*
+
+---
+
+## Kesimpulan Singkat (Jawaban FAQ Anda)
+
+- **Mana yang Omzet?** → Pemasukan (Total Penjualan).
+- **Mana yang Profit / Net Profit?** → **Laba Bersih** (Hasil akhir setelah barang terjual dikurangi modal belanja barang yang terjual dan uang listrik/gaji).
+- **Mengapa Modal Belanja tidak langsung memotong Profit?** → Karena barangnya berubah wujud menjadi "Aset (Stok Barang)". Profit hanya berkurang (dipotong Harga Modal) ketika barang tersebut benar-benar melayang/terjual ke tangan konsumen. Inilah ilmu akuntansi paling akurat!

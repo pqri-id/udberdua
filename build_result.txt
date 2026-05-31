@@ -1,0 +1,22 @@
+[ERR] [31m✗[39m Build failed in 1.72s
+
+BUILD FAILED:
+[31m[vite]: Rollup failed to resolve import "lucide-react" from "C:/laragon/www/udberdua/resources/js/Pages/Auth/Login.jsx".
+This is most likely unintended because it can break your application at runtime.
+If you do want to externalize this module explicitly add it to
+`build.rollupOptions.external`[39m
+
+[31m[vite]: Rollup failed to resolve import "lucide-react" from "C:/laragon/www/udberdua/resources/js/Pages/Auth/Login.jsx".
+This is most likely unintended because it can break your application at runtime.
+If you do want to externalize this module explicitly add it to
+`build.rollupOptions.external`[39m
+    at viteLog (file:///C:/laragon/www/udberdua/node_modules/vite/dist/node/chunks/config.js:33635:57)
+    at file:///C:/laragon/www/udberdua/node_modules/vite/dist/node/chunks/config.js:33669:73
+    at onwarn (file:///C:/laragon/www/udberdua/node_modules/@vitejs/plugin-react/dist/index.js:90:7)
+    at file:///C:/laragon/www/udberdua/node_modules/vite/dist/node/chunks/config.js:33669:28
+    at onRollupLog (file:///C:/laragon/www/udberdua/node_modules/vite/dist/node/chunks/config.js:33664:63)
+    at onLog (file:///C:/laragon/www/udberdua/node_modules/vite/dist/node/chunks/config.js:33467:4)
+    at file:///C:/laragon/www/udberdua/node_modules/rollup/dist/es/shared/node-entry.js:20981:32
+    at Object.logger [as onLog] (file:///C:/laragon/www/udberdua/node_modules/rollup/dist/es/shared/node-entry.js:22968:9)
+    at ModuleLoader.handleInvalidResolvedId (file:///C:/laragon/www/udberdua/node_modules/rollup/dist/es/shared/node-entry.js:21712:26)
+    at file:///C:/laragon/www/udberdua/node_modules/rollup/dist/es/shared/node-entry.js:21670:26
